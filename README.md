@@ -5,7 +5,7 @@
 | 项 | 值 |
 | --- | --- |
 | 包名 | `com.tongqu.relay` |
-| 版本 | 1.1（versionCode 2） |
+| 版本 | 1.1 Beta 1（versionName `1.1-beta1`，versionCode 2） |
 | 体积 | 约 33 KB |
 | 最低系统 | Android 8.0（API 26） |
 | targetSdk | 31（Android 12） |
@@ -253,7 +253,7 @@ extra : cmd = start | stop | cancel_all | test
 
 黑名单是「这个应用的通知不要补横幅」，不是「屏蔽这个应用的通知」——原通知照常投递，中继只是不参与。
 
-白名单（只转发名单内应用）在 1.1 里没做，结构上留了位置：判断方向反过来即可。
+白名单（只转发名单内应用）在 1.1 Beta 1 里没做，结构上留了位置：判断方向反过来即可。
 
 ---
 
@@ -326,7 +326,7 @@ aapt2 compile / link  ->  javac（android.jar）  ->  d8  ->  塞 dex  ->  zipal
 
 keystore 不入库，口令不写死，构建前设置环境变量 `RELAY_KS_PASS`。
 
-### 12.2 换图不用改代码
+### 12.2 换图不用改代码（1.2 规划，1.1 Beta 1 尚未包含）
 
 三级回退，优先级从高到低：
 
