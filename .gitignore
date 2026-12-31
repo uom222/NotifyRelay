@@ -1,0 +1,21 @@
+# 构建产物
+build/
+out/
+*.apk
+*.idsig
+
+# 签名材料，绝对不要入库
+sign/
+*.jks
+*.keystore
+*.p12
+
+# 本机配置与临时文件
+*.bak
+*.log
+local.properties
+.vscode/
+.idea/
+
+# 打包脚本生成的目录
+_temp/
